@@ -1,4 +1,4 @@
-<!-------- Rust Community Store - terms of service page -------->
+<!-------- AusRust - terms of service page -------->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,17 +6,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rust Community Store - Terms of Service</title>
+    <title>AusRust - Terms of Service</title>
     <meta name="description"
-        content="Rust Community Store terms of service page.">
-    <link rel="stylesheet" href="./css/styles.css">
+        content="AusRust terms of service page.">
+    <link rel="stylesheet" href="styles.css">
     <link rel="icon" type="image/x-icon" href="./img/rust-logo.png">
 </head>
 
 <!-- page body -->
 <body>
     <!-- Navigation -->
-    {% include "shared-nav.html" %}
+    <header class="site-header">
+        <nav class="nav" aria-label="Main navigation">
+            <a class="brand" href="index.html">AusRust</a>
+            <div class="nav-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </div>
+        </nav>
+    </header>
 
     <!-- Main content -->
     <main>
@@ -27,7 +35,7 @@
 
                 <!-- Terms intro -->
                 <p class="terms-description">
-                    These terms explain how users should use the Rust Community Store, manage their account,
+                    These terms explain how users should use AusRust, manage their account,
                     purchase virtual items, and follow community/server rules.
                 </p>
 
@@ -110,7 +118,11 @@
     </main>
 
     <!-- Shared footer -->
-    {% include "shared-footer.html" %}
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; 2026 AusRust. All rights reserved.</p>
+        </div>
+    </footer>
 
     <!-- Javascript -->
     <script src="js/main.js"></script>
