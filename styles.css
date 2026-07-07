@@ -1,14 +1,25 @@
 :root {
-    --bg: #101214;
-    --panel: #181b1f;
-    --panel-soft: #20242a;
+    --bg: #0f1114;
+    --bg-soft: #14171b;
+    --panel: #181c21;
+    --panel-soft: #20252b;
+    --surface: var(--panel);
+    --surface-alt: var(--panel-soft);
     --text: #f2f4f5;
-    --muted: #aeb6bf;
-    --border: #333941;
+    --muted: #aeb7c2;
+    --text-muted: var(--muted);
+    --text-soft: #7f8994;
+    --border: #2f363f;
+    --border-soft: #252b33;
     --accent: #dd3333;
+    --accent-hover: #f04a4a;
     --accent-soft: rgba(221, 51, 51, 0.14);
     --link: #ff6b6b;
-    --max-width: 920px;
+    --success: #2fbf71;
+    --warning: #f0a33a;
+    --danger: #dd3333;
+    --info: #4d8dff;
+    --max-width: 980px;
 }
 
 * {
@@ -81,8 +92,8 @@ body > ul a {
 }
 
 .site-header {
-    border-bottom: 1px solid var(--border);
-    background: #14171a;
+    border-bottom: 1px solid var(--border-soft);
+    background: var(--bg-soft);
 }
 
 .nav {
@@ -197,15 +208,25 @@ main {
     margin-top: 22px;
 }
 
-.card {
+.card,
+.policy-card {
     padding: 18px;
     border: 1px solid var(--border);
     border-radius: 8px;
     background: var(--panel);
 }
 
+.card:hover,
+.policy-card:hover,
+.privacy-card:hover,
+.terms-card:hover {
+    border-color: rgba(221, 51, 51, 0.45);
+}
+
 .card h2,
-.card h3 {
+.card h3,
+.policy-card h2,
+.policy-card h3 {
     margin-top: 0;
 }
 
@@ -283,15 +304,20 @@ main {
     font-weight: 700;
 }
 
+.button:hover {
+    background: var(--accent-hover);
+    text-decoration: none;
+}
+
 .button.secondary {
     background: var(--panel-soft);
     border: 1px solid var(--border);
 }
 
 .site-footer {
-    border-top: 1px solid var(--border);
+    border-top: 1px solid var(--border-soft);
     color: var(--muted);
-    background: #14171a;
+    background: var(--bg-soft);
 }
 
 .footer-inner {
